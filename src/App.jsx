@@ -17,27 +17,9 @@ const playersData = [
     type: 'player'
   },
   {
-    id: 'p3',
-    title: 'Círculo Radios Mundial',
-    url: 'https://circulo-radios-mundial.vercel.app/',
-    type: 'player'
-  },
-  {
     id: 'p4',
     title: 'Radio Centro',
     url: 'https://radiocentro.vercel.app/',
-    type: 'player'
-  },
-  {
-    id: 'p5',
-    title: 'Radio Player',
-    url: 'https://catalogo.ksmservicios.com.ar/players/radioplayer.html',
-    type: 'player'
-  },
-  {
-    id: 'p6',
-    title: 'Radio Player 2',
-    url: 'https://catalogo.ksmservicios.com.ar/players/radio_player2.html',
     type: 'player'
   },
   {
@@ -98,39 +80,9 @@ const websData = [
     type: 'web'
   },
   {
-    id: 'w7',
-    title: 'Skins Demo',
-    url: 'https://catalogo.ksmservicios.com.ar/webs/os-web-skins-demo.html',
-    type: 'web'
-  },
-  {
-    id: 'w8',
-    title: 'Visual Catalog',
-    url: 'https://catalogo.ksmservicios.com.ar/webs/visual-catalog.html',
-    type: 'web'
-  },
-  {
-    id: 'w9',
-    title: 'Catalogo 2',
-    url: 'https://catalogo.ksmservicios.com.ar/webs/catalogo2.html',
-    type: 'web'
-  },
-  {
-    id: 'w10',
-    title: 'Radio Nova 88.5 FM',
-    url: 'https://muestra-ksm.vercel.app/',
-    type: 'web'
-  },
-  {
     id: 'w11',
     title: 'La Radio del Rincón (Muestra 1)',
     url: 'https://muestra1-omega.vercel.app/',
-    type: 'web'
-  },
-  {
-    id: 'w12',
-    title: 'La Radio del Rincón (Muestra 2)',
-    url: 'https://muestra2-five.vercel.app/',
     type: 'web'
   },
   {
